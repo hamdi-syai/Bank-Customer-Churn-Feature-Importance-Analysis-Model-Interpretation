@@ -109,7 +109,9 @@ Metrics used across all models:
 - Review engagement strategy for low-income customers with personalized, value-focused offers
 
 ## 📸 Visualizations
-*(Add key charts from the notebook here)*
+<img width="1790" height="1190" alt="téléchargement (5)" src="https://github.com/user-attachments/assets/5b00c0de-bcaa-4858-a631-b974ee175e50" />
+<img width="1590" height="1190" alt="téléchargement (6)" src="https://github.com/user-attachments/assets/59e32916-a31f-4a0b-8c2e-c5c48f86bc1b" />
+
 
 ## 🚀 Future Improvements
 - Apply SMOTE or class weighting to address class imbalance more explicitly
